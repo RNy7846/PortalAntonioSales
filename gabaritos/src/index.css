@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Identidade do Portal Pedagógico (mesma paleta, fonte e acabamento de css/styles.css e index.html do Portal). */
+@theme {
+  --font-sans: "Inter", "InterVariable", system-ui, "Segoe UI", Roboto, sans-serif;
+  --color-marca-50: #F0FAF8;
+  --color-marca-100: #D7F0EB;
+  --color-marca-200: #ADDDD4;
+  --color-marca-300: #7CC5B9;
+  --color-marca-400: #3FA596;
+  --color-marca-500: #16897C;
+  --color-marca-600: #0F766E;
+  --color-marca-700: #0B615A;
+  --color-marca-800: #0A4E49;
+  --color-marca-900: #083B37;
+}
+
+:root {
+  --fundo: #F8F9FA;
+  --borda: #E5E7EB;
+  --texto: #111827;
+  --marca: #0F766E;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+body { background: var(--fundo); color: var(--texto); font-size: 15px; font-feature-settings: 'cv11', 'ss01'; }
+
+.tabular, table, time { font-variant-numeric: tabular-nums; }
+
+input[type=checkbox], input[type=radio] { accent-color: var(--marca); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--marca); outline-offset: 2px; }
+
+/* Abas do cabeçalho, iguais às do Portal */
+.nav-link {
+  display: flex; align-items: center; padding: 0 0.75rem; white-space: nowrap;
+  font-size: 0.875rem; color: #4B5563; border-bottom: 2px solid transparent; border-top: 2px solid transparent;
+}
+.nav-link:hover { color: #111827; }
+.nav-link[aria-current="page"] { color: var(--marca); border-bottom-color: var(--marca); font-weight: 500; }
+
+.spinner {
+  width: 1.75rem; height: 1.75rem; border: 2px solid var(--borda); border-top-color: var(--marca);
+  border-radius: 9999px; animation: girar 0.8s linear infinite;
+}
+@keyframes girar { to { transform: rotate(360deg); } }
+
+/* Abas roláveis em telas estreitas: rola com o dedo/trackpad, sem a barra de rolagem aparecendo */
+nav { scrollbar-width: none; }
+nav::-webkit-scrollbar { display: none; }

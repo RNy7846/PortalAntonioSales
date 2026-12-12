@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+# ambiente Python usado só para gerar imagens de teste
+testes/py/.venv/
+testes/fixtures/
+__pycache__/
